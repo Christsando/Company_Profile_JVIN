@@ -3,60 +3,59 @@
 
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- fonts -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap"
-        rel="stylesheet">
-
-    <!-- translate tailwind to css -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="dist/output.css">
     <!-- <script src="https://cdn.tailwindcss.com"></script> -->
 
     <!-- business logo -->
     <link rel="icon" href="assets/images/company_logo.png" type="image/png" />
 
-    <!-- website title -->
     <title>Products | CV Java Indo Nusantara</title>
 </head>
 
-<body class="bg-gray-200">
+<body class="bg-[#F3EEE5]">
 
     <!-- Hero container -->
-    <header class="relative h-[300px] bg-cover bg-center"
-        style="background-image: url('assets/images/hero_background.png');">
-
-        <!-- content section -->
-        <div class="flex gap-20 px-10 md:px-28 flex min-h-screen py-8 md:py-10 flex-col">
-            <!-- content -->
-            <div id="navbar"></div>
-            <div class="text-white font-lato text-2xl lg:text-4xl font-bold">
-                <h1><span class="text-important">Our</span> Product Variant's</h1>
-            </div>
-        </div>
-
-
-        <div class="absolute -bottom-4 left-0 w-full">
-            <div class="dot-pattern h-20"></div>
-            <div class="px-8 md:px-28 flex gap-4 translate-y-3.5">
-                <div class="glass-box w-24 h-14 sm:w-40 md:w-[400px] md:h-14"></div>
-                <div class="glass-box w-20 h-14 sm:w-18 md:w-40 md:h-14"></div>
-                <div class="glass-box w-14 h-14 sm:w-14 md:w-20 md:h-14"></div>
-                <div class="glass-box w-8 h-14 sm:w-10 md:w-10 md:h-14"></div>
-                <div class="glass-box w-4 h-14 sm:w-4 md:w-8 md:h-14"></div>
-            </div>
+    <header class="bg-[#181210] pb-8">
+        <div id="navbar"></div>
+        <div class="flex flex-col mt-4 gap-4 max-w-7xl mx-auto px-4 md:px-8 lg:px-0 border-b border-b-[#54443A]">
+            <p class="text-[#D9A775] tracking-widest text-xs font-semibold">PRODUCT COLLECTION  /  01–02</p>
+            <h1 class="text-[#FAF5EC] text-3xl md:text-6xl font-playfair">Shisha charcoal briquettes</h1>
+            <p class="text-[#CBBDB2] md:text-base text-sm">Two coconut charcoal briquette shapes, each suited to a different kind of session.</p>
+            <p class="text-[#D9A775] flex font-playfair text-lg md:text-3xl self-end mb-2">01–02</p>
         </div>
     </header>
 
     <!-- main content -->
-    <main class="flex justify-center relative z-50">
-        <div class="main-content-container">
-            <h1 class="text-important detail-page-title py-10 animate-slide-left">PRODUCT VARIANTS</h1>
-            <div id="product1-card-container" class="animate-slide-right"></div>
-            <div id="product2-card-container" class="animate-slide-left"></div>
+    <main class="flex flex-col md:flex-row gap-12 py-8 justify-center max-w-7xl mx-auto px-4 md:px-8 lg:px-0">
+        <div class="bg-[#EAE0D2] animate-slide-right rounded-md md:rounded-none">
+            <div class="flex flex-col">
+                <img src="assets/images/products/hexagonal.jpeg" alt="cube-sisha" class="rounded-t-md md:rounded-t-none h-32 md:h-52 w-full object-center object-cover"/>
+                <div class="px-4 py-4 flex flex-col gap-2 md:gap-4">
+                    <p class="tracking-widest text-xs font-semibold text-[#815032]">01  /  SHISHA CHARCOAL</p>
+                    <a href="product-hexagonal.html" class="cursor-pointer font-playfair text-xl md:text-3xl text-[#231C18] flex justify-between items-center">
+                        HEXAGONAL FOR SISHA
+                        <span class="text-2xl">↗</span>
+                    </a>
+                    <p class="text-[#655851] text-justify">Hexagonal briquettes are designed for longer sessions and higher efficiency, making them suitable for heavy usage.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bg-[#EAE0D2] rounded-md animate-slide-left md:rounded-none">
+            <div class="flex flex-col">
+                <img src="assets/images/products/cube.png" alt="cube-sisha" class="rounded-t-md md:rounded-t-none h-32 md:h-52 w-full object-center object-cover"/>
+                <div class="px-4 py-4 flex flex-col gap-2 md:gap-4">
+                    <p class="tracking-widest text-xs font-semibold text-[#815032]">02  /  SHISHA CHARCOAL</p>
+                    <a href="product-cube.html" class="cursor-pointer font-playfair text-xl md:text-3xl text-[#231C18] flex justify-between items-center">
+                        CUBE FOR SISHA
+                        <span class="text-2xl">↗</span>
+                    </a>
+                    <p class="text-[#655851] text-justify">Cube briquettes are the most popular choice for shisha users due to
+                        their balance between heat and durability.</p>
+                </div>
+            </div>
         </div>
     </main>
 

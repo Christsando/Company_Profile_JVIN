@@ -30,6 +30,61 @@ function initHamburger() {
     });
 }
 
+function initProductWhatsAppCube() {
+    const waProduct = document.getElementById("wa-product");
+
+    if (!waProduct) return;
+
+    const productName = "Cube for Shisha";
+    const productCategory = "Shisha Charcoal";
+    const productSizes = [
+        "22 × 22 × 22 mm",
+        "25 × 25 × 25 mm",
+        "26 × 26 × 26 mm"
+    ];
+
+    const message = `Halo CV Java Indo Nusantara!
+Saya ingin menanyakan informasi lebih lanjut mengenai produk Anda.
+
+Produk : ${productName}
+Kategori : ${productCategory}
+Ukuran yang diminati : ${productSizes.join(", ")}
+
+Nama :
+Pertanyaan : `;
+
+    waProduct.href = `https://wa.me/6281234716262?text=${encodeURIComponent(message)}`;
+}
+
+function initProductWhatsAppHexagonal() {
+    const waProduct = document.getElementById("wa-product");
+
+    if (!waProduct) return;
+
+    const productName = "Hexagonal for Shisha";
+    const productCategory = "Shisha Charcoal";
+    const productSizes = [
+        "18 × 35 mm",
+        "18 × 50 mm",
+        "20 × 35 mm",
+        "20 × 50 mm",
+        "22 × 42 mm",
+        "25 × 25 × 50 mm"
+    ];
+
+    const message = `Halo CV Java Indo Nusantara!
+Saya ingin menanyakan informasi lebih lanjut mengenai produk Anda.
+
+Produk : ${productName}
+Kategori : ${productCategory}
+Ukuran yang diminati : ${productSizes.join(", ")}
+
+Nama :
+Pertanyaan : `;
+
+    waProduct.href = `https://wa.me/6281234716262?text=${encodeURIComponent(message)}`;
+}
+
 function renderCards(data, containerId, renderer) {
     const container = document.getElementById(containerId);
 

@@ -3,22 +3,6 @@
 @tailwind utilities;
 
 @layer components {
-    .dot-pattern {
-        @apply pointer-events-none w-full absolute opacity-60;
-        background-image: radial-gradient(#8C1C13 1.5px, transparent 1px);
-        background-size: 20px 20px;
-    }
-
-    .bg-dot-pattern {
-        @apply bg-cardSection;
-        background-image: radial-gradient(#2A2A2A 2px, transparent 0px);
-        background-size: 20px 20px;
-    }
-
-    .glass-box {
-        @apply relative pointer-events-auto bg-black/10 rounded-full backdrop-blur-sm border border-white/20;
-    }
-
     .section-title {
         @apply font-lato text-xl md:text-2xl lg:text-3xl font-bold text-white;
     }
@@ -40,7 +24,7 @@
     }
 
     .nav-link {
-        @apply font-lato font-medium text-lg text-white font-lato hover:text-important;
+        @apply text-base text-[#CBBDB2] hover:text-[#D9A775];
     }
 
     .button {
@@ -84,9 +68,9 @@
 
 .nav-link a.active {
     /* sesuaikan dengan design kamu */
-    color: #D97904;
-    border-bottom: 2px solid #D97904;
-    font-weight: bold;
+    color: #D9A775;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #D9A775;
 }
 
 #mobile-menu a.active {
