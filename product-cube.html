@@ -4,147 +4,70 @@
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- fonts -->
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap"
         rel="stylesheet">
-
-    <!-- translate tailwind to css -->
     <link rel="stylesheet" href="dist/output.css">
     <!-- <script src="https://cdn.tailwindcss.com"></script> -->
 
-    <!-- business logo -->
     <link rel="icon" href="assets/images/company_logo.png" type="image/png" />
-
-    <!-- website title -->
     <title>Products | CV Java Indo Nusantara</title>
 </head>
 
-<body class="bg-gray-200">
+<body class="bg-[#FAF5EC]">
+    <div id="navbar"></div>
 
     <!-- Hero container -->
-    <header class="relative h-[300px] bg-cover bg-center"
-        style="background-image: url('assets/images/hero_background.png');">
-
-        <!-- content section -->
-        <div class="flex gap-20 px-10 md:px-28 flex min-h-screen py-8 md:py-10 flex-col">
-            <!-- content -->
-            <div id="navbar"></div>
-            <div class="text-white font-lato text-2xl lg:text-4xl font-bold">
-                <h1><span class="text-important">Cube </span> Sisha</h1>
-            </div>
-        </div>
-
-
-        <div class="absolute -bottom-4 left-0 w-full">
-            <div class="dot-pattern h-20"></div>
-            <div class="px-8 md:px-28 flex gap-4 translate-y-3.5">
-                <div class="glass-box w-24 h-14 sm:w-40 md:w-[400px] md:h-14"></div>
-                <div class="glass-box w-20 h-14 sm:w-18 md:w-40 md:h-14"></div>
-                <div class="glass-box w-14 h-14 sm:w-14 md:w-20 md:h-14"></div>
-                <div class="glass-box w-8 h-14 sm:w-10 md:w-10 md:h-14"></div>
-                <div class="glass-box w-4 h-14 sm:w-4 md:w-8 md:h-14"></div>
-            </div>
+    <header class="bg-[#EAE0D2] py-6">
+        <div class="mx-auto max-w-7xl px-4 md:px-8 lg:px-0">
+            <h2 class="text-[#815032] text-xs">PRODUCTS / CUBE FOR SHISHA</h2>
         </div>
     </header>
 
     <!-- main content -->
-    <div class="flex justify-center">
-        <div class="main-content-container">
-            <div class="flex items-center relative z-50">
-                <a href="products.html" onclick="if(history.length > 1){ history.back(); return false; }"><i
-                        class="flex mr-6 text-important fas fa-circle-chevron-left text-3xl"></i></a>
-                <h1 class="text-important detail-page-title py-10">CUBE FOR SISHA</h1>
-            </div>
-
-            <div class="bg-cardSection relative z-50 animate-slide-right">
-
-                <!-- desktop screen -->
-                <div class="hidden md:grid grid-cols-2">
-                    <div class="flex flex-col gap-10 p-6 text-white">
-                        <p class="description-text text-white">Cube briquettes are the most popular choice for shisha
-                            users due to their balance between heat and durability.</p>
-                        <h1 class="font-lato text-2xl text-white">SIZE</h1>
-                        <ul class="description-text text-white">
-                            <li>
-                                <div class="flex justify-between">
-                                    <p>22mm (22 x 22 x 22)</p>
-                                    <p>96 pcs / 1 kg</p>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="flex justify-between">
-                                    <p>25mm (25 x 25 x 25)</p>
-                                    <p>72 pcs / 1 kg</p>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="flex justify-between">
-                                    <p>26mm (26 x 26 x 26)</p>
-                                    <p>64 pcs / 1 kg</p>
-                                </div>
-                            </li>
-                        </ul>
-
-                        <a href="#">
-                            <button class="button w-[200px]">
-                                ORDER
-                            </button>
-                        </a>
-                    </div>
-                    <div class="flex justify-end">
-                        <div class="bg-emphasisColor h-full w-4"></div>
-                        <img src="assets/images/products/cube.png" alt="cube for shisa"
-                            class="h-full w-[480px] object-center object-cover" />
-                    </div>
-                </div>
-
-                <!-- phone screen -->
-                <div class="md:hidden">
-                    <div>
-                        <img src="assets/images/products/cube.png" alt="cube for shisa"
-                            class="h-[260px] w-full object-center object-cover" />
-                        <div class="bg-emphasisColor h-4 w-full"></div>
-                    </div>
-
-                    <div class="flex flex-col gap-10 p-6 text-white">
-                        <p class="description-text text-white">Cube briquettes are the most popular choice for shisha
-                            users due to their balance between heat and durability.</p>
-                        <h1 class="font-lato text-2xl text-white">SIZE</h1>
-                        <ul class="description-text text-white">
-                            <li>
-                                <div class="flex justify-between">
-                                    <p>22mm (22 x 22 x 22)</p>
-                                    <p>96 pcs / 1 kg</p>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="flex justify-between">
-                                    <p>25mm (25 x 25 x 25)</p>
-                                    <p>72 pcs / 1 kg</p>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="flex justify-between">
-                                    <p>26mm (26 x 26 x 26)</p>
-                                    <p>64 pcs / 1 kg</p>
-                                </div>
-                            </li>
-                        </ul>
-
-                        <a href="#">
-                            <button class="button w-[180px]">
-                                ORDER
-                            </button>
-                        </a>
-                    </div>
-                </div>
-            </div>
+    <main class="max-w-7xl mx-auto px-4 md:px-8 lg:px-0 pb-12">
+        <div class="flex items-center">
+            <a href="products.html" onclick="if(history.length > 1){ history.back(); return false; }"><i
+                    class="flex mr-6 text-important fas fa-circle-chevron-left text-3xl"></i></a>
+            <h1 class="text-important detail-page-title py-10">CUBE FOR SISHA</h1>
         </div>
-    </div>
+
+        <div class="grid gridd-cols-1 md:grid-cols-2 gap-12">
+
+            <div class="flex flex-col">
+                <img src="assets/images/products/cube.png" alt="hexagonal for shisa"
+                    class="md:h-auto md:w-full object-center object-cover" />
+                <span class="text-[#D9A775] text-xs font-semibold bg-[#181210] py-4 w-full px-8">01 / COCONUT SHELL CHARCOAL</span>
+            </div>
+
+            <div class="animate-slide-right flex flex-col gap-2 md:gap-4">
+                <p class="text-[#815032] tracking-widest text-xs font-semibold">01 / SHISHA CHARCOAL</p>
+                <h1 class="text-[#231C18] text-3xl md:text-4xl lg:text-6xl font-playfair">Cube for Shisha</h1>
+                <p class="animate-slide-left text-[#655851] text-justify">Cube briquettes are the most popular choice for shisha users due to their balance between heat and durability.</p>
+
+                <div class="bg-[#EAE0D2] px-4 pb-4 mt-4 lg:mt-8">
+                    <div class="grid grid-cols-2">
+                        <p class="text-[#815032] tracking-widest text-xs font-semibold py-4 border-b border-b-[#D5C9BA]">AVAILABLE SIZES</p>
+                        <p class="text-[#815032] tracking-widest text-xs font-semibold py-4 border-b border-b-[#D5C9BA]">PIECES PER KG</p>
+                        <p class="text-[#231C18] tracking-widest text-xs font-semibold py-4 border-b border-b-[#D5C9BA]">22 × 22 × 22 mm</p>
+                        <p class="text-[#231C18] tracking-widest text-xs font-semibold py-4 border-b border-b-[#D5C9BA]">96 pcs / 1 kg</p>
+                        <p class="text-[#231C18] tracking-widest text-xs font-semibold py-4 border-b border-b-[#D5C9BA]">25 × 25 × 25 mm</p>
+                        <p class="text-[#231C18] tracking-widest text-xs font-semibold py-4 border-b border-b-[#D5C9BA]">72 pcs / 1 kg</p>
+                        <p class="text-[#231C18] tracking-widest text-xs font-semibold py-4 border-b border-b-[#D5C9BA]">26 × 26 × 26 mm</p>
+                        <p class="text-[#231C18] tracking-widest text-xs font-semibold py-4 border-b border-b-[#D5C9BA]">64 pcs / 1 kg</p>
+                    </div>
+                </div>
+
+                <a id="wa-product" href="#" target="_blank"
+                    class="bg-[#231C18] text-[#EAE0D2] text-center tracking-widest text-sm font-semibold py-4 px-6 mt-4 hover:bg-[#815032] transition-colors">
+                    <i class="fab fa-whatsapp mr-2"></i>
+                    INQUIRE ABOUT THIS PRODUCT
+                </a>
+            </div>
+
+        </div>
+    </main>
 
     <div id="footer"></div>
 
@@ -153,6 +76,7 @@
     <script src="js/data.js"></script>
     <script src="js/main.js"></script>
     <script src="js/loadComponent.js"></script>
+    <script>initProductWhatsAppCube();</script>
 </body>
 
 </html>

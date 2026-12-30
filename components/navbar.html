@@ -1,40 +1,57 @@
-<nav class="relative flex items-center justify-between">
-
-    <!-- Desktop Menu -->
-    <ul class="hidden md:flex gap-16">
-        <li class="nav-link"><a href="index.html">Home</a></li>
-        <li class="nav-link"><a href="contact.html">Contact</a></li>
-        <li class="nav-link relative group">
-            <a href="products.html">Products<i
-                    class="ml-2 fas fa-chevron-down transition-transform duration-300 group-hover:rotate-180"></i></a>
-
-            <!-- Submenu -->
-            <ul class="absolute top-full left-0 bg-black flex flex-col min-w-[160px] max-h-0 overflow-hidden transition-all duration-300 ease-in-out group-hover:max-h-[300px] group-hover:py-2">
-                <li><a href="product-cube.html" class="nav-link block px-4 py-2 hover:bg-white/10">Cube For Sisha</a></li>
-                <li><a href="product-hexagonal.html" class="nav-link block px-4 py-2 hover:bg-white/10">Hexagonal For Sisha</a></li>
+<!-- Desktop Menu -->
+<div class="bg-[#181210]">
+    <div class="md:px-8 lg:px-0 py-8 max-w-7xl mx-auto hidden md:flex items-center justify-between w-full border-b border-[#D9A775] pb-4">
+        <div class="flex items-center gap-4">
+            <img src="assets/images/company_logo_alt.png" alt="company_logo" class="hidden md:w-14 md:h-14 object-cover object-center md:flex" />
+            <h1 class="flex flex-col gap-1">
+                <span class="text-white text-base md:text-xl tracking-wide font-semibold">JAVA INDO NUSANTARA</span>
+                <span class="text-important text-[#D9A775] text-2xl md:text-xs tracking-widest">COCONUT CHARCOAL /
+                    INDONESIA</span>
+            </h1>
+        </div>
+    
+        <nav>
+            <ul class="flex justify-between gap-12">
+                <li class="nav-link"><a href="index.html">Home</a></li>
+                <li class="nav-link"><a href="contact.html">Contact</a></li>
+                <li class="nav-link relative group">
+                    <a href="products.html">Products<i class="ml-2 fas fa-chevron-down transition-transform duration-300 group-hover:rotate-180"></i></a>
+    
+                    <!-- Submenu -->
+                    <ul
+                        class="absolute top-full left-0 bg-black flex flex-col min-w-[160px] max-h-0 overflow-hidden transition-all duration-300 ease-in-out group-hover:max-h-[300px] group-hover:py-2">
+                        <li><a href="product-cube.html" class="nav-link block px-4 py-2 hover:bg-white/10">Cube ForSisha</a>
+                        </li>
+                        <li><a href="product-hexagonal.html" class="nav-link block px-4 py-2 hover:bg-white/10">Hexagonal
+                                For Sisha</a></li>
+                    </ul>
+                </li>
+                <li class="nav-link"><a href="about_us.html">About Us</a></li>
             </ul>
-        </li>
-        <!-- <li><a href="export.html">Export</a></li> -->
-        <li class="nav-link"><a href="about_us.html">About Us</a></li>
-    </ul>
-
-    <!-- Hamburger -->
-    <button id="menu-btn" class="md:hidden text-white text-3xl">
-        <i class="fa fa-bars"></i>
-    </button>
-
-    <!-- Logo -->
-    <a href="index.html">
-        <img src="assets/images/company_logo.png" alt="company_logo"
-            class="w-12 h-12 object-cover object-center md:hidden" />
-    </a>
-
-    <!-- Mobile Menu -->
-    <div id="mobile-menu" class="md:hidden flex flex-col gap-4 mt-4 bg-black p-4 absolute top-full left-0 w-full z-50">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="contact.html" class="nav-link">Contact</a>
-        <a href="products.html" class="nav-link">Products</a>
-        <!-- <a href="export.html">Export</a> -->
-        <a href="about_us.html" class="nav-link">About Us</a>
+        </nav>
     </div>
-</nav>
+</div>
+
+<!-- Phone menu -->
+<div class="p-4 bg-[#181210]">
+    <div class="relative flex items-center justify-between">
+        <!-- Hamburger -->
+        <button id="menu-btn" class="md:hidden text-white text-3xl">
+            <i class="fa fa-bars"></i>
+        </button>
+    
+        <!-- Logo -->
+        <a href="index.html">
+            <img src="assets/images/company_logo_alt.png" alt="company_logo" class="w-12 h-12 object-cover object-center md:hidden" />
+        </a>
+    
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden flex flex-col gap-4 mt-4 bg-black p-4 absolute top-full left-0 w-full z-50">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="products.html" class="nav-link">Products</a>
+            <!-- <a href="export.html">Export</a> -->
+            <a href="about_us.html" class="nav-link">About Us</a>
+        </div>
+    </div>
+</div>

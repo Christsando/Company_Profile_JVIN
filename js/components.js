@@ -66,48 +66,18 @@ function createCardProcess({ img, number, title, subtitle, color }, index) {
 // PRODUCTS SECTION
 function createCardProduct1({ img }) {
     return `
-        <div class="bg-cardSection mb-20">
+        <div class="bg-[#EAE0D2] rounded-md md:rounded-none">
 
             <!-- desktop screen -->
-            <div class="hidden md:grid grid-cols-2">
-
-                <div class="text-primaryTeks px-4 py-4">
-                    <h2 class="font-lato text-3xl mb-20">HEXAGONAL FOR SISHA</h2>
-                    <p class="font-playfair mb-20 w-full">Hexagonal briquettes are 
-                    designed for longer sessions and higher efficiency, making them suitable for heavy usage.</p>
-
-                    <a href="product-hexagonal.html">
-                        <button class="button">
-                            VIEW PRODUCT
-                        </button>
+            <div class="flex flex-col">
+                <img src=${img} alt="cube-sisha" class="rounded-t-md md:rounded-t-none h-32 md:h-52 w-full object-center object-cover"/>
+                <div class="px-4 py-4 flex flex-col gap-2 md:gap-4">
+                    <p class="tracking-widest text-xs font-semibold text-[#815032]">01  /  SHISHA CHARCOAL</p>
+                    <a href="product-hexagonal.html" class="cursor-pointer font-playfair text-xl md:text-3xl text-[#231C18] flex justify-between items-center">
+                        HEXAGONAL FOR SISHA
+                        <span class="text-2xl">↗</span>
                     </a>
-                </div>
-                <div class="flex md:justify-end">
-                    <div class="bg-neutralColor h-full w-4"></div>
-                    <img src=${img} alt="cube-sisha"
-                        class="h-full w-[480px] object-center object-cover " />
-                </div>
-            </div>
-
-            <!-- phone screen -->
-            <div class="md:hidden grid grid-cols-1">
-                <div>
-                    <img src=${img} alt="cube-sisha"
-                        class="h-[220px] w-full object-center object-cover " />
-                    <div class="bg-neutralColor h-6 w-full"></div>
-                </div>
-
-                <div class="flex flex-col gap-8 text-primaryTeks px-4 py-4 text-left">
-                    <h2 class="font-lato text-xl lg:text-3xl">HEXAGONAL FOR SISHA</h2>
-                    <p class="font-playfair w-full text-justify">Hexagonal briquettes are 
-                    designed for longer sessions and higher efficiency, making them suitable for heavy usage.</p>
-                    <div class="text-right">
-                        <a href="product-hexagonal.html">
-                            <button class="button">
-                                VIEW PRODUCT
-                            </button>
-                        </a>
-                    </div>
+                    <p class="text-[#655851] text-justify">Hexagonal briquettes are designed for longer sessions and higher efficiency, making them suitable for heavy usage.</p>
                 </div>
             </div>
         </div>
@@ -116,48 +86,19 @@ function createCardProduct1({ img }) {
 
 function createCardProduct2({ img }) {
     return `
-        <div class="bg-cardSection mb-20">
+        <div class="bg-[#EAE0D2] rounded-md md:rounded-none">
+
             <!-- desktop screen -->
-            <div class="hidden md:grid grid-cols-2">
-
-                <div class="flex md:justify-start">
-                    <img src=${img} alt="cube-sisha"
-                        class="h-full lg:h-[360px] w-[480px] object-center object-cover " />
-                    <div class="bg-emphasisColor h-full w-4"></div>
-                </div>
-
-                <div class="text-right text-primaryTeks px-4 py-4">
-                    <h2 class="font-lato text-3xl mb-20">CUBE FOR SISHA</h2>
-                    <p class="font-playfair mb-20 w-full">Cube briquettes are the most popular choice for shisha users due to
-                        their balance between heat and durability.</p>
-
-                    <a href="product-cube.html">
-                        <button class="button">
-                            VIEW PRODUCT
-                        </button>
+            <div class="flex flex-col">
+                <img src=${img} alt="cube-sisha" class="rounded-t-md md:rounded-t-none h-32 md:h-52 w-full object-center object-cover"/>
+                <div class="px-4 py-4 flex flex-col gap-2 md:gap-4">
+                    <p class="tracking-widest text-xs font-semibold text-[#815032]">02  /  SHISHA CHARCOAL</p>
+                    <a href="product-cube.html" class="cursor-pointer font-playfair text-xl md:text-3xl text-[#231C18] flex justify-between items-center">
+                        CUBE FOR SISHA
+                        <span class="text-2xl">↗</span>
                     </a>
-                </div>
-            </div>
-
-            <!-- phone screen -->
-            <div class="md:hidden grid grid-cols-1">
-                <div>
-                    <img src=${img} alt="cube-sisha"
-                        class="h-[220px] w-full object-center object-cover " />
-                    <div class="bg-emphasisColor h-6 w-full"></div>
-                </div>
-
-                <div class="flex flex-col gap-8 text-primaryTeks px-4 py-4 text-left">
-                    <h2 class="font-lato text-xl lg:text-3xl">CUBE FOR SISHA</h2>
-                    <p class="font-playfair w-full text-justify">Cube briquettes are the most popular choice for shisha users due
-                        to their balance between heat and durability.</p>
-                    <div class="text-right">
-                        <a href="product-cube.html">
-                            <button class="button">
-                                VIEW PRODUCT
-                            </button>
-                        </a>
-                    </div>
+                    <p class="text-[#655851] text-justify">Cube briquettes are the most popular choice for shisha users due to
+                        their balance between heat and durability.</p>
                 </div>
             </div>
         </div>
